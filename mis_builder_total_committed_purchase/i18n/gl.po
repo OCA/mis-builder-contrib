@@ -6,75 +6,90 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__account_id
+#, fuzzy
 msgid "Account"
-msgstr ""
+msgstr "Conta"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__analytic_account_id
+#, fuzzy
 msgid "Analytic Account"
-msgstr ""
+msgstr "Conta analítica"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__credit
+#, fuzzy
 msgid "Credit"
-msgstr ""
+msgstr "Haber"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__date
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__debit
+#, fuzzy
 msgid "Debit"
-msgstr ""
+msgstr "Debe"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model,name:mis_builder_total_committed_purchase.model_mis_total_committed_purchase
+#, fuzzy
 msgid "MIS Total Purchase Commitment"
-msgstr ""
+msgstr "Compromiso total de compra MIS"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: mis_builder_total_committed_purchase
 #: model:ir.model.fields,field_description:mis_builder_total_committed_purchase.field_mis_total_committed_purchase__purchase_order_id
+#, fuzzy
 msgid "Purchase Order"
-msgstr ""
+msgstr "Pedido de compra"
