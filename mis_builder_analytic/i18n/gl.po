@@ -6,90 +6,108 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__account_id
+#, fuzzy
 msgid "Account"
-msgstr ""
+msgstr "Conta"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__analytic_account_id
+#, fuzzy
 msgid "Analytic Account"
-msgstr ""
+msgstr "Conta analítica"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__analytic_line_id
+#, fuzzy
 msgid "Analytic entry"
-msgstr ""
+msgstr "Apunte analítico"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__balance
+#, fuzzy
 msgid "Balance"
-msgstr ""
+msgstr "Saldo"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__credit
+#, fuzzy
 msgid "Credit"
-msgstr ""
+msgstr "Haber"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__date
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__debit
+#, fuzzy
 msgid "Debit"
-msgstr ""
+msgstr "Debe"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__move_line_id
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: mis_builder_analytic
 #: model:ir.model,name:mis_builder_analytic.model_mis_account_analytic_line
+#, fuzzy
 msgid "MIS Account Analytic Line"
-msgstr ""
+msgstr "Liña de conta analítica MIS"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields.selection,name:mis_builder_analytic.selection__mis_account_analytic_line__state__posted
+#, fuzzy
 msgid "Posted"
-msgstr ""
+msgstr "Publicado"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields,field_description:mis_builder_analytic.field_mis_account_analytic_line__state
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: mis_builder_analytic
 #: model:ir.model.fields.selection,name:mis_builder_analytic.selection__mis_account_analytic_line__state__draft
+#, fuzzy
 msgid "Unposted"
-msgstr ""
+msgstr "Non publicado"
